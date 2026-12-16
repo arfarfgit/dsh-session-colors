@@ -1,0 +1,71 @@
+{
+    "name":  "@npmghost/dsh-session-colors",
+    "version":  "0.1.1",
+    "description":  "Per-session colour marks for DeepSeek Harness: a colour bar in the sidebar and a picker in the composer dock.",
+    "type":  "module",
+    "main":  "./src/index.js",
+    "exports":  {
+                    ".":  "./src/index.js",
+                    "./client":  "./src/client.js",
+                    "./package.json":  "./package.json"
+                },
+    "files":  [
+                  "src",
+                  "cordis.patch.yml",
+                  "README.md",
+                  "LICENSE",
+                  "locale",
+                  "icon.svg",
+                  "screenshot.png"
+              ],
+    "dsh":  {
+                "bundle":  {
+                               "patch":  "./cordis.patch.yml"
+                           },
+                "client":  {
+                               "platform":  "web",
+                               "inject":  [
+                                              "@deepseek-ai/dsh-client-ui-conversation"
+                                          ]
+                           }
+            },
+    "engines":  {
+                    "node":  "\u003e=20",
+                    "dsh":  "\u003e=0.2.2-rc.2 \u003c0.3.0-0 || \u003e=0.3.0-rc.2 \u003c0.4.0"
+                },
+    "keywords":  [
+                     "dsh-plugin",
+                     "dsh",
+                     "deepseek-harness",
+                     "session",
+                     "colors",
+                     "sidebar"
+                 ],
+    "license":  "MIT",
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/arfarfgit/dsh-session-colors.git"
+                   },
+    "dependencies":  {
+                         "@deepseek-ai/schemastery":  "^3.18.4"
+                     },
+    "peerDependencies":  {
+                             "@deepseek-ai/dsh-client-ui-conversation":  "\u003e=0.2.2-rc.2 \u003c0.3.0-0 || \u003e=0.3.0-rc.2 \u003c0.4.0",
+                             "react":  "\u003e=18.2.0 \u003c20.0.0"
+                         },
+    "peerDependenciesMeta":  {
+                                 "@deepseek-ai/dsh-client-ui-conversation":  {
+                                                                                 "optional":  true
+                                                                             },
+                                 "react":  {
+                                               "optional":  true
+                                           }
+                             },
+    "scripts":  {
+                    "test":  "node --test tests/*.test.mjs"
+                },
+    "homepage":  "https://github.com/arfarfgit/dsh-session-colors#readme",
+    "bugs":  {
+                 "url":  "https://github.com/arfarfgit/dsh-session-colors/issues"
+             }
+}

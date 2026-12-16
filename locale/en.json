@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session colours",
+    "description": "Give any session a colour mark: a bar on its sidebar row and a picker in the session header. Marks live in a bounded JSON file in the profile's data directory, so they survive a restart."
+  }
+}
