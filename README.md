@@ -3,7 +3,7 @@
 Per-session colour marks for DeepSeek Harness: a colour bar on the session's sidebar row and a
 picker in the composer dock. Marks are stored on the Host, so they survive a restart.
 
-![Sidebar colour bars](https://cdn.jsdelivr.net/npm/@npmghost/dsh-session-colors@0.1.1/screenshot.png)
+![Sidebar colour bars](https://cdn.jsdelivr.net/gh/arfarfgit/dsh-session-colors@main/screenshot.png)
 
 Built for `@deepseek-ai/dsh-desktop-runtime` **0.2.2-rc.3**, and compatible
 with **0.3.0-rc.x** (verified on 0.3.0-rc.3). The `engines.dsh` range is `>=0.2.2-rc.2 <0.3.0-0 ||
